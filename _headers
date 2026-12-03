@@ -7,13 +7,13 @@
 /partner-offers.js
   Cache-Control: public, max-age=0, must-revalidate
 
-/index.html
+/
   Cache-Control: public, max-age=0, must-revalidate
 
-/angebote.html
+/angebote
   Cache-Control: public, max-age=0, must-revalidate
 
-/musik-dj.html
+/musik-dj
   Cache-Control: public, max-age=0, must-revalidate
 
 /editorial-finish.css

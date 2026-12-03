@@ -5,6 +5,9 @@ import { Script } from 'node:vm';
 
 const root=process.cwd();
 const text=path=>readFileSync(resolve(root,path),'utf8');
+const origin='https://alltagsfinder-auto.pages.dev';
+const toRoute=name=>name.replace(/\.html$/, '');
+const pageFile=pathname=>pathname==='/' ? 'index.html' : decodeURIComponent(pathname.slice(1))+'.html';
 const fail=x=>{throw Error('Alltagsfinder QA: '+x);};
 const html=text('index.html');
 const anchor='window.ALLTAGSFINDER_PRODUCTS = ';
@@ -27,7 +30,7 @@ const guides=readdirSync(resolve(root,'ratgeber')).filter(n=>n.endsWith('.html')
 if(guides.length<10)fail('fewer than 10 separate guide pages');
 const guideIndex=text('ratgeber.html');
 for(const name of guides){
-  if(!guideIndex.includes('ratgeber/'+name))fail('guide not linked: '+name);
+  if(!guideIndex.includes('href="/ratgeber/'+toRoute(name)+'"'))fail('guide not linked: '+name);
   const page=text('ratgeber/'+name);
   if(!page.includes('Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.'))fail('missing associate note in '+name);
   if(!page.includes('Keine bezahlten Produkttests'))fail('missing editorial note in '+name);
@@ -98,7 +101,7 @@ for(const id of ['dj-controller','dynamisches-mikrofon','audiointerface','led-pa
  if(!item?.image || !existsSync(resolve(root,item.image)))fail('Missing own reference image for '+id);
  if(!item.imageAlt?.includes('Referenzbild'))fail('Image alt should state reference for '+id);
 }
-if (!html.includes('href="angebote.html"')) fail('Home page does not link to genuine offers');
+if (!html.includes('href="/angebote"')) fail('Home page does not link to genuine offers');
 const partnersContext={window:{}};
 try { new Script(partnerJS,{filename:'partner-offers.js'}).runInNewContext(partnersContext,{timeout:1000}); }
 catch(e){ fail('Unable to read public affiliate link registry: '+e.message); }
@@ -120,11 +123,11 @@ for(const [id,offer] of Object.entries(active)){
 }
 for(const page of ['index.html','angebote.html','musik-dj.html','ratgeber.html','ueber-uns.html','impressum.html','datenschutz.html','transparenz.html']){
  const src=text(page);
- if(!src.includes('href="angebote.html"')) fail('Missing offer navigation in '+page);
- if(!src.includes('href="impressum.html"')) fail('Missing legal link in '+page);
+ if(!src.includes('href="/angebote"')) fail('Missing offer navigation in '+page);
+ if(!src.includes('href="/impressum"')) fail('Missing legal link in '+page);
 }
 const sitemap=text('sitemap.xml');
-if(!sitemap.includes('/angebote.html</loc>') || guides.some(n=>!sitemap.includes('/ratgeber/'+n+'</loc>')))
+if(!sitemap.includes('/angebote</loc>') || guides.some(n=>!sitemap.includes('/ratgeber/'+toRoute(n)+'</loc>')))
   fail('Sitemap does not reference every current buying guide and the offer page');
 // Google readiness: one unique canonical URL per sitemap entry.
 const sitemapURLs=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
@@ -132,9 +135,14 @@ if(sitemapURLs.length!==20 || new Set(sitemapURLs).size!==sitemapURLs.length)
   fail('Unexpected sitemap URL count or duplicate URLs');
 for(const url of sitemapURLs){
   if(!url.startsWith('https://alltagsfinder-auto.pages.dev/'))fail('Sitemap external or wrong host: '+url);
-  const path=url.endsWith('.dev/')?'index.html':url.split('.dev/')[1];
+  const parsed=new URL(url);
+  if(parsed.search || parsed.hash || !/^\/(?:[\w-]+(?:\/[\w-]+)*)?$/.test(parsed.pathname))
+    fail('Sitemap URL must be a final, extensionless page: '+url);
+  const path=pageFile(parsed.pathname);
   if(!existsSync(resolve(root,path)))fail('Sitemap target missing: '+path);
   const src=text(path);
+  const og=src.match(/<meta[^>]*property="og:url"[^>]*content="([^"]+)"/);
+  if(og && og[1]!==url)fail('Open Graph URL mismatched: '+path);
   if(!src.includes('<link rel="canonical" href="'+url+'"/>'))
     fail('Canonical URL missing or mismatched: '+path);
 }
@@ -146,18 +154,18 @@ if(!contactHtml.includes('id="alltagsfinder-kontaktformular"') || !contactHtml.i
 if(contactHtml.includes('E-Mail-Entwurf') || contactHtml.includes('novalidate'))fail('Contact form still claims mail draft or disables native validity checks');
 for(const field of ['Name','email','Thema','Nachricht'])if(!contactHtml.includes('name="'+field+'"'))fail('Contact form field missing: '+field);
 if(!contactHtml.includes('name="_gotcha"'))fail('Form.taxi honeypot field missing');
-if(!contactHtml.includes('href="datenschutz.html#kontaktformular"'))fail('Contact form privacy link missing');
+if(!contactHtml.includes('href="/datenschutz#kontaktformular"'))fail('Contact form privacy link missing');
 if(!contactHtml.includes('href="mailto:djalpha2000.music@gmail.com?'))fail('Contact email fallback missing');
 const contactScript=text('kontakt.js');
 try{new Script(contactScript,{filename:'kontakt.js'})}catch(e){fail('Contact form JavaScript invalid: '+e.message)}
 if(contactScript.includes('preventDefault') && !contactScript.includes('No preventDefault:'))fail('A JavaScript interception could prevent real form submission');
 if(contactScript.includes('window.location.href'))fail('Old email-draft redirect must not intercept real form submission');
 if(!text('datenschutz.html').includes('id="kontaktformular"') || !text('datenschutz.html').includes('Form.taxi'))fail('Contact processing privacy text missing');
-for(const page of ['index.html','angebote.html','musik-dj.html','ratgeber.html','ueber-uns.html','impressum.html','datenschutz.html','transparenz.html'])if(!text(page).includes('href="kontakt.html"'))fail('Contact link missing in '+page);
+for(const page of ['index.html','angebote.html','musik-dj.html','ratgeber.html','ueber-uns.html','impressum.html','datenschutz.html','transparenz.html'])if(!text(page).includes('href="/kontakt"'))fail('Contact link missing in '+page);
 for(const page of ['index.html','angebote.html','musik-dj.html','ratgeber.html','ueber-uns.html','kontakt.html','impressum.html','datenschutz.html','transparenz.html']){
  const src=text(page);
  const mobile=src.match(/<nav\b[^>]*class="mobile-nav"[^>]*>[\s\S]*?<\/nav>/);
- if(!mobile || !mobile[0].includes('href="kontakt.html"'))
+ if(!mobile || !mobile[0].includes('href="/kontakt"'))
    fail('Mobile menu contact link missing on '+page);
 }
 if(!text('impressum.html').includes('Alltagsfinder per E-Mail kontaktieren'))
@@ -175,7 +183,7 @@ for(const [page,stale] of [
  if(text(page).includes(stale))fail('Outdated site information still present: '+page);
 }
 for(const page of guides.map(name=>'ratgeber/'+name))
- if(!text(page).includes('href="../kontakt.html"'))fail('Guide contact link missing: '+page);
+ if(!text(page).includes('href="/kontakt"'))fail('Guide contact link missing: '+page);
 const headerRules=text('_headers');
 for(const rule of [
  'X-Content-Type-Options: nosniff',
@@ -188,16 +196,17 @@ for(const rule of [
 // Validate local navigation routes on all 20 indexed-candidate pages,
 // including the eleven buying guides (not only links in shared footers).
 for(const url of sitemapURLs){
- const page=url.endsWith('.dev/')?'index.html':url.split('.dev/')[1];
+ const page=pageFile(new URL(url).pathname);
  const src=text(page);
  for(const match of src.matchAll(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["']/g)){
   const href=match[1];
-  if(/^(?:#|https?:|mailto:|tel:|sms:|data:|javascript:)/i.test(href) || href.includes(String.fromCharCode(36,123)))continue;
+  if(/^(?:#|mailto:|tel:|sms:|data:|javascript:)/i.test(href) || href.includes(String.fromCharCode(36,123)))continue;
   let dest;
-  try{dest=new URL(href,'https://alltagsfinder-auto.pages.dev/'+page)}
+  try{dest=new URL(href,url)}
   catch{fail('Invalid internal link in '+page+': '+href)}
-  if(dest.origin!=='https://alltagsfinder-auto.pages.dev')continue;
-  const target=decodeURIComponent(dest.pathname.replace(/^\/+/,'')||'index.html');
+  if(dest.origin!==origin)continue;
+  if(dest.pathname.endsWith('.html'))fail('Internal page link points to a redirect: '+page+' -> '+href);
+  const target=/\.[^/]+$/.test(dest.pathname) ? decodeURIComponent(dest.pathname.slice(1)) : pageFile(dest.pathname);
   if(!existsSync(resolve(root,target)))fail('Broken internal link: '+page+' -> '+href);
  }
 }
@@ -235,7 +244,7 @@ if(websiteSchema['@type']!=='WebSite' || websiteSchema.name!=='Alltagsfinder' ||
   fail('Home WebSite structured data inconsistent with public website');
 if(!html.includes('property="og:site_name" content="Alltagsfinder"'))
   fail('Home social preview branding missing');
-for(const page of sitemapURLs.map(url=>url.endsWith('.dev/')?'index.html':url.split('.dev/')[1])){
+for(const page of sitemapURLs.map(url=>pageFile(new URL(url).pathname))){
  const src=text(page);
  if(/<meta[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(src))
    fail('Public page still contains meta robots noindex: '+page);
