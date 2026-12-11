@@ -19,3 +19,6 @@
 | Anker Prime USB-C-Ladestation 200 W | B0CZ7BN1MF | https://www.amazon.de/dp/B0CZ7BN1MF | https://www.amazon.de/dp/B0CZ7BN1MF/ref=nosim?tag=alltagsfin03b-21 |
 
 Vor Einbau: vorhandene Katalog-IDs passend zuordnen und auf Duplikate prüfen; eigene Beschreibung und gekennzeichnete Illustrationen bzw. rechtmäßig nutzbare Bilder; CSV und Katalog synchron halten. Linkprüfung ist kein Nachweis für Modellzuordnung, Verfügbarkeit, Provision oder Kontofreigabe. main unverändert lassen.
+
+## Betreiberbestätigung 11.12.2026
+Alle 13 in dieser Runde aufgeführten ASINs wurden vom Betreiber ausdrücklich als erfolgreich im Amazon-Linkprüfer geprüft bestätigt. Trackingprüfung damit laut Betreiber abgeschlossen; keine unabhängige Prüfung der einzelnen Ergebnisse. Zielmodell, Variante, aktuelle Verfügbarkeit, Bildrechte und Kennzeichnung weiterhin separat prüfen. Keine automatische Freischaltung oder Produktionsänderung.
