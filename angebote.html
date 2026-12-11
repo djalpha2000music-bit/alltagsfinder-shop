@@ -121,7 +121,7 @@
 </div>
 </main>
 <footer class="site-footer"><div class="shell footer-top"><div class="footer-brand"><a class="brand" href="/"><span aria-hidden="true" class="brand-mark"><span></span><span></span><span></span><span></span></span><span>alltags<span class="brand-accent">finder</span><span class="brand-period">.</span></span></a><p>Clevere Ideen. Klare Orientierung.<br/>Einfacher entscheiden, bewusster auswählen.</p></div><div class="footer-links"><div><h4>Entdecken</h4><a href="/angebote">Partnerangebote</a><a href="/musik-dj">Musik &amp; DJ</a><a href="/#entdecken">Produktideen</a><a href="/#kategorien">Kategorien</a><a href="/ratgeber">Ratgeber</a></div><div><h4>Informationen</h4><a href="/ueber-uns">Über uns</a><a href="/transparenz">Affiliate-Transparenz</a><a href="/kontakt">Kontakt</a><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div></div></div><div class="shell footer-bottom"><span>© <span id="year">2026</span> Alltagsfinder · Aufbau</span><span>*Einzelne gekennzeichnete Partnerangebote sind verfügbar.</span></div><div class="shell amazon-disclosure" role="note">Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. <a href="/transparenz">Informationen zu Partnerlinks</a></div></footer>
-<script src="partner-offers.js?v=20261211-25"></script>
+<script src="partner-offers.js?v=20261211-25-images"></script>
 <script>
 (() => {
  const entries=Object.entries(window.ALLTAGSFINDER_PARTNER_OFFERS||{});
@@ -225,7 +225,7 @@
       visual.appendChild(symbol);
    }
    const label=document.createElement("small");
-   label.textContent="REFERENZ-/SYMBOLBILD";visual.appendChild(label);
+   label.textContent=offer.image?.startsWith("assets/offer-")?(offer.imageAlt?.startsWith("KI-Illustration")?"KI-ILLUSTRATION · KEIN ORIGINALFOTO":"PRODUKTILLUSTRATION · KEIN ORIGINALFOTO"):"REFERENZ-/SYMBOLBILD";visual.appendChild(label);
    const body=document.createElement("div");body.className="more-offer-body";
    const badge=document.createElement("div");badge.className="more-offer-label";badge.textContent="WERBUNG · PARTNERLINK";
    const h=document.createElement("h3");h.textContent=offer.title||id.replaceAll("-"," ");
