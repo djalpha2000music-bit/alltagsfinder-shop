@@ -2,8 +2,8 @@
 <html lang="de">
 <head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="theme-color" content="#241b4a"/>
-<meta name="description" content="Alltagsfinder zeigt nur echte, klar gekennzeichnete Partnerangebote mit Links zu Händlern und eigenen Kaufhilfen. Kein eigener Onlineshop."/>
-<title>Partnerangebote entdecken | Alltagsfinder</title>
+<meta name="description" content="Entdecke Partnerangebote für Technik, Haushalt, Musik, Homeoffice und Freizeit. Mit Produktsuche, Kaufhinweisen und transparent gekennzeichneten Amazon-Links."/>
+<title>Partnerangebote für Technik, Haushalt &amp; DJ | Alltagsfinder</title>
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="de_DE"/>
 <meta property="og:site_name" content="Alltagsfinder"/>
@@ -11,10 +11,11 @@
 <meta property="og:description" content="Gekennzeichnete Partnerangebote und kostenlose Kaufhilfen – echte Händlerlinks, verständliche Auswahlhilfe."/>
 <meta property="og:url" content="https://alltagsfinder-auto.pages.dev/angebote"/>
 <meta name="twitter:card" content="summary"/>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/><link href="style.css" rel="stylesheet"/><link href="signature.css" rel="stylesheet"/><link href="angebote.css" rel="stylesheet"/>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/><link href="style.css" rel="stylesheet"/><link href="signature.css" rel="stylesheet"/><link href="angebote.css?v=20261211-ux" rel="stylesheet"/>
 <script defer src="info.js"></script>
 <link rel="canonical" href="https://alltagsfinder-auto.pages.dev/angebote"/>
 <link href="editorial-finish.css?v=20261116-iphonefix" rel="stylesheet"/>
+<link href="angebote-ux.css?v=20261211" rel="stylesheet"/>
 </head><body class="offers-page">
 <div class="preview-strip" role="status"><span class="pulse-dot"></span><strong>Alltagsfinder im Aufbau</strong> · Gekennzeichnete Partnerangebote, weitere Katalogeinträge sind Ideen.</div>
 <header class="site-header" id="top"><div class="shell header-inner">
@@ -27,11 +28,11 @@
 <div class="offers-wrap">
 <section class="offers-hero"><div class="offers-hero-main">
 <div class="offers-eyebrow">ALLTAGSFINDER · OFFEN UND TRANSPARENT</div>
-<h1>Nicht mehr suchen.<br/><em>Besser entdecken.</em></h1>
-<p class="offers-lead">Entdecke echte, gekennzeichnete Partnerangebote mit kostenlosen Kaufhilfen. Unsere Bilder sind Illustrationen – Originalfotos, Preise und den Kauf findest du direkt beim Händler.</p>
+<h1>Gute Funde.<br/><em>Für deinen Alltag.</em></h1>
+<p class="offers-lead">Entdecke praktische Produkte für Technik, Haushalt, Musik und mehr. Vergleiche die Auswahl und prüfe aktuelle Preise, Originalbilder und Verfügbarkeit direkt bei Amazon.</p>
 <nav class="offers-shortcuts" aria-label="Schnell zu unseren Angeboten">
- <a class="offers-shortcut-primary" href="#angebote">Alle Partnerangebote ansehen</a>
- <a href="#kopfhoerer-check">Kostenlose Kopfhörer-Kaufhilfe</a>
+ <a class="offers-shortcut-primary" href="#more-offers">Alle Partnerangebote ansehen</a>
+ <a href="/ratgeber">Kostenlose Kaufhilfen</a>
 </nav>
 <div class="offers-hero-stamp">✦ FINDE DEINEN NÄCHSTEN GUTEN FUND</div>
 <div class="offer-share-row">
@@ -41,12 +42,15 @@
 </div><aside class="offers-count" aria-label="Anzahl aktuell hinterlegter Partnerangebote"><strong id="offer-count">–</strong><span id="offer-count-label">Angebote werden geladen</span><p>670 Produktideen sind im großen Katalog erfasst. Die meisten davon sind noch keine kaufbaren Händlerangebote.</p></aside></section>
 <div class="offers-eyebrow" id="angebote">AKTUELL BEI ALLTAGSFINDER</div>
 <h2 class="offers-section-title">Das könnte dein nächster Fund sein.</h2>
-<nav class="offers-quick-lanes" aria-label="Direkt zum passenden Partnerangebot">
- <a href="#featured-offer"><span aria-hidden="true">♫</span><strong>Kopfhörer</strong><small>Sound checken</small></a>
- <a href="#angebot-dj-controller"><span aria-hidden="true">▦</span><strong>Controller</strong><small>Auflegen starten</small></a>
- <a href="#angebot-audiointerface"><span aria-hidden="true">◉</span><strong>Studio</strong><small>Signal aufnehmen</small></a>
- <a href="#angebot-led-par"><span aria-hidden="true">✺</span><strong>Licht</strong><small>Atmosphäre schaffen</small></a>
-</nav>
+<nav class="offer-category-jumps" aria-label="Nach Themen filtern"><a href="/angebote#more-offers" data-offer-category="">Alle</a><a href="/angebote?category=musik#more-offers" data-offer-category="musik">Musik &amp; DJ</a><a href="/angebote?category=technik#more-offers" data-offer-category="technik">Technik</a><a href="/angebote?category=haushalt#more-offers" data-offer-category="haushalt">Haushalt</a><a href="/angebote?category=gaming#more-offers" data-offer-category="gaming">Streaming</a><a href="/angebote?category=homeoffice#more-offers" data-offer-category="homeoffice">Homeoffice</a><a href="/angebote?category=freizeit#more-offers" data-offer-category="freizeit">Sport &amp; Freizeit</a><a href="/angebote?category=unterwegs#more-offers" data-offer-category="unterwegs">Unterwegs</a></nav>
+<section id="more-offers" class="more-offers" hidden aria-labelledby="more-offers-title"><div class="offers-eyebrow">ALLE PARTNERANGEBOTE</div><h2 class="offers-section-title" id="more-offers-title">Finde das passende Produkt</h2><div class="offer-filter-panel" id="offer-filter-panel">
+ <div class="offer-filter-control"><label for="offer-search">Angebote suchen</label>
+ <input id="offer-search" type="search" placeholder="z. B. Powerbank, Webcam, Trinkflasche" autocomplete="off"/></div>
+ <div class="offer-filter-control"><label for="offer-category">Kategorie</label>
+ <select id="offer-category"><option value="">Alle Kategorien</option></select></div>
+ <button type="button" class="offer-reset" id="offer-reset">Filter zurücksetzen</button><p id="offer-filter-result" class="offer-filter-result" role="status" aria-live="polite"></p>
+</div>
+<div class="more-offers-grid" id="more-offers-grid"></div><p id="offer-empty" hidden>Keine passenden Angebote. Probiere einen anderen Suchbegriff oder setze die Filter zurück.</p></section>
 <article class="offer-panel" id="featured-offer" aria-labelledby="kopfhoerer-title">
 <div class="offer-visual"><img src="assets/doqaus-kopfhoerer-referenz.webp" alt="Generiertes Referenzbild eines schwarzen Over-Ear-DJ-Kopfhörers mit Kabel. Kein offizielles DOQAUS-Produktfoto." width="520" height="520" loading="eager" decoding="async"/><span class="offer-picture-tag">REFERENZBILD · ORIGINALPRODUKT BEI AMAZON ANSEHEN</span></div>
 <div class="offer-copy">
@@ -67,14 +71,7 @@
  <div class="offers-highlight"><span class="hi-icon" aria-hidden="true">✳</span><div><strong>Entscheide ohne Druck</strong><span>Kaufhilfen kostenlos nutzen – ohne Anmeldung oder eigenen Checkout.</span></div></div>
 </section>
 
-<section id="more-offers" class="more-offers" hidden aria-labelledby="more-offers-title"><div class="offers-eyebrow">WEITERE FREIGEGEBENE PARTNERANGEBOTE</div><h2 class="offers-section-title" id="more-offers-title">Weitere Angebote aus unseren Themenwelten</h2><div class="offer-filter-panel" id="offer-filter-panel">
- <div class="offer-filter-control"><label for="offer-search">Angebote suchen</label>
- <input id="offer-search" type="search" placeholder="Produkt oder Händler" autocomplete="off"/></div>
- <div class="offer-filter-control"><label for="offer-category">Kategorie</label>
- <select id="offer-category"><option value="">Alle Kategorien</option></select></div>
- <p id="offer-filter-result" class="offer-filter-result" role="status" aria-live="polite"></p>
-</div>
-<div class="more-offers-grid" id="more-offers-grid"></div></section>
+
 
 <section class="headphone-check" id="kopfhoerer-check" aria-labelledby="headphone-check-title">
   <div class="headphone-check-heading">
@@ -141,7 +138,7 @@
  countEl.textContent=String(count).padStart(2,"0");
  labelEl.textContent=count===1?"Partnerangebot hinterlegt":"Partnerangebote hinterlegt";
  const banner=document.querySelector(".preview-strip");
- if(banner)banner.innerHTML='<span class="pulse-dot"></span><strong>Alltagsfinder im Aufbau</strong> · '+count+' gekennzeichnete Händlerangebote; übrige Einträge sind Produktideen.';
+ if(banner)banner.innerHTML='<span class="pulse-dot"></span><strong>Alltagsfinder</strong> · '+count+' gekennzeichnete Händlerangebote; übrige Einträge sind Produktideen.';
  const button=document.getElementById("doqaus-link");
  const featured=document.getElementById("featured-offer");
  const first=window.ALLTAGSFINDER_PARTNER_OFFERS?.["dj-kopfhoerer"];
@@ -187,7 +184,7 @@
  const shareButton=document.getElementById("offer-share-btn");
  const shareFeedback=document.getElementById("offer-share-feedback");
  shareButton?.addEventListener("click",async()=>{
-   const url=window.location.origin+window.location.pathname;
+   const url=window.location.origin+window.location.pathname+window.location.search;
    if(navigator.share){
      try {
        await navigator.share({title:"Alltagsfinder – Partnerangebote",text:"Partnerangebote und Kaufhilfen bei Alltagsfinder",url});
@@ -202,7 +199,7 @@
      shareFeedback.textContent="Kopieren nicht verfügbar – Link oben aus der Adresszeile übernehmen.";
    }
  });
- const more=live.filter(([id])=>id!=="dj-kopfhoerer");
+ const more=live.slice();
  if(!more.length)return;
  const filterCards=[];
  const container=document.getElementById("more-offers-grid");
@@ -234,7 +231,8 @@
    const link=document.createElement("a");link.className="offer-buy";link.href=href;
    link.target="_blank";link.rel="sponsored nofollow noopener";
    link.referrerPolicy="strict-origin-when-cross-origin";
-   link.textContent="Beim Händler ansehen ↗";
+   link.textContent=offer.merchant.toLowerCase()==="amazon"?"Bei Amazon ansehen ↗":"Beim Händler ansehen ↗";
+   link.setAttribute("aria-label",h.textContent+" – bei "+offer.merchant+" ansehen, öffnet neuen Tab");
    body.append(badge,h,description,merchant,link);
    article.append(visual,body);
    container.appendChild(article);
@@ -249,19 +247,34 @@
  for(const cat of categories){
    const option=document.createElement("option");option.value=cat;option.textContent=categoryNames[cat]||cat.charAt(0).toLocaleUpperCase("de")+cat.slice(1);categorySelect.appendChild(option);
  }
+ const normalize=value=>String(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("de").replace(/ß/g,"ss").replace(/ø/g,"o").replace(/ł/g,"l").replace(/æ/g,"ae").replace(/œ/g,"oe").replace(/[^a-z0-9]+/g," ").trim();
+ const chips=Array.from(document.querySelectorAll("[data-offer-category]"));
+ const reset=document.getElementById("offer-reset");
+ const empty=document.getElementById("offer-empty");
+ const initial=new URLSearchParams(location.search);
+ const requested=initial.get("category")||"";
+ if(categories.includes(requested))categorySelect.value=requested;
+ searchInput.value=initial.get("q")||"";
  const updateOffers=()=>{
-   const term=searchInput.value.trim().toLocaleLowerCase("de");
+   const terms=normalize(searchInput.value).split(" ").filter(Boolean);
    const category=categorySelect.value;
    let visible=0;
    for(const entry of filterCards){
-     const show=(!term||entry.search.includes(term))&&(!category||entry.category===category);
+     const haystack=normalize(entry.search+" "+entry.category+" "+(categoryNames[entry.category]||""));
+     const show=terms.every(term=>haystack.includes(term))&&(!category||entry.category===category);
      entry.article.hidden=!show;
      if(show)visible++;
    }
-   filterResult.textContent=visible===1?"1 weiteres Angebot gefunden":visible+" weitere Angebote gefunden";
+   filterResult.textContent=visible+" von "+count+" Partnerangeboten"+(visible===1?" sichtbar":" sichtbar");
+   empty.hidden=visible!==0;
+   reset.disabled=!category&&!searchInput.value;
+   for(const chip of chips){if(chip.dataset.offerCategory===category)chip.setAttribute("aria-current","true");else chip.removeAttribute("aria-current");}
+   const url=new URL(location.href);if(category)url.searchParams.set("category",category);else url.searchParams.delete("category");if(searchInput.value.trim())url.searchParams.set("q",searchInput.value.trim());else url.searchParams.delete("q");history.replaceState(null,"",url);
  };
  searchInput.addEventListener("input",updateOffers);
  categorySelect.addEventListener("change",updateOffers);
+ reset.addEventListener("click",()=>{categorySelect.value="";searchInput.value="";updateOffers();searchInput.focus();});
+ for(const chip of chips)chip.addEventListener("click",event=>{event.preventDefault();categorySelect.value=chip.dataset.offerCategory;searchInput.value="";updateOffers();document.getElementById("more-offers").scrollIntoView({block:"start"});});
  updateOffers();
 })();
 </script></body></html>
