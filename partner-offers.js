@@ -67,8 +67,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "RØDE PSA1+ Mikrofonarm",
     "category": "musik",
     "description": "Mikrofonarm für ein aufgeräumtes Aufnahme- oder Streaming-Setup.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-mikrofonarm.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp RØDE PSA1+ Mikrofonarm; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "powerbank": {
     "merchant": "Amazon",
@@ -77,8 +77,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "Anker Nano Powerbank 10.000 mAh",
     "category": "technik",
     "description": "Mobile Powerbank mit 10.000 mAh als Ergänzung für unterwegs.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-powerbank.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp Anker Nano Powerbank 10.000 mAh; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "usb-hub": {
     "merchant": "Amazon",
@@ -87,8 +87,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "UGREEN Revodok Pro 6-in-1",
     "category": "technik",
     "description": "USB-C-Hub Revodok Pro 75775 mit USB-C-Videoausgang statt HDMI. Für geeignete Notebooks und weitere kompatible Geräte.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-usb-hub.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp UGREEN Revodok Pro 6-in-1; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "streaming-webcam": {
     "merchant": "Amazon",
@@ -97,8 +97,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "Logitech C920s HD Pro Webcam",
     "category": "gaming",
     "description": "Webcam für Videogespräche, Streaming und Tutorials. Die C920s besitzt eine Abdeckblende.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-streaming-webcam.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp Logitech C920s HD Pro Webcam; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "fitnessmatte": {
     "merchant": "Amazon",
@@ -107,8 +107,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "HyperMotion Fitnessmatte",
     "category": "freizeit",
     "description": "Trainingsmatte für geeignete Bodenübungen und Yoga.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-fitnessmatte.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp HyperMotion Fitnessmatte; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "usb-c-ladestation": {
     "merchant": "Amazon",
@@ -117,8 +117,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "Anker Prime USB-C-Ladestation 200 W",
     "category": "technik",
     "description": "Anker Prime Ladestation mit bis zu 200 W Gesamtleistung für kompatible Geräte.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-usb-c-ladestation.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp Anker Prime USB-C-Ladestation 200 W; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "kabel-organizer": {
     "merchant": "Amazon",
@@ -127,8 +127,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "MiuCo Kabelmanagement-Set",
     "category": "technik",
     "description": "Set zur Ordnung von Kabeln am Schreibtisch und Arbeitsplatz.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-kabel-organizer.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp MiuCo Kabelmanagement-Set; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "schubladeneinsatz": {
     "merchant": "Amazon",
@@ -137,8 +137,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "Amazon Basics Schubladen-Organizer",
     "category": "haushalt",
     "description": "Organizer zur übersichtlichen Unterteilung von Schubladen.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-schubladeneinsatz.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp Amazon Basics Schubladen-Organizer; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "vorratsbehaelter": {
     "merchant": "Amazon",
@@ -147,8 +147,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "EMSA Clip & Close 3er-Set",
     "category": "haushalt",
     "description": "Dreiteiliges Vorratsbehälter-Set für die Küchenorganisation.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-vorratsbehaelter.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp EMSA Clip & Close 3er-Set; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "reise-organizer": {
     "merchant": "Amazon",
@@ -157,8 +157,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "OSDUE Koffer-Organizer 8-teilig",
     "category": "unterwegs",
     "description": "Koffer-Organizer-Set zur Sortierung von Kleidung und Reiseutensilien.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-reise-organizer.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp OSDUE Koffer-Organizer 8-teilig; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "trinkflasche": {
     "merchant": "Amazon",
@@ -167,8 +167,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "KIVY Trinkflasche 650 ml",
     "category": "unterwegs",
     "description": "Wiederverwendbare Trinkflasche mit 650 ml Fassungsvermögen für unterwegs.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-trinkflasche.svg",
+    "imageAlt": "KI-Illustration zum Produkttyp KIVY Trinkflasche 650 ml; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "laptopstaender": {
     "merchant": "Amazon",
@@ -177,8 +177,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "DURABLE FOLD Laptopständer",
     "category": "homeoffice",
     "description": "Laptopständer für einen individuell eingerichteten Arbeitsplatz.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-laptopstaender.svg",
+    "imageAlt": "KI-Illustration zum Produkttyp DURABLE FOLD Laptopständer; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "technik-usb-stick": {
     "merchant": "Amazon",
@@ -187,8 +187,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "SanDisk Ultra Flair 64 GB",
     "category": "technik",
     "description": "Kompakter USB-Speicher mit 64 GB für den Transport von Dateien.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-technik-usb-stick.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp SanDisk Ultra Flair 64 GB; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "technik-wlan-repeater": {
     "merchant": "Amazon",
@@ -197,8 +197,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "FRITZ!Repeater 1200 AX",
     "category": "technik",
     "description": "WLAN-Repeater zur Erweiterung eines bestehenden Funknetzes, mit Wi-Fi 6.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-technik-wlan-repeater.svg",
+    "imageAlt": "KI-Illustration zum Produkttyp FRITZ!Repeater 1200 AX; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "technik-uberspannungsschutzleiste": {
     "merchant": "Amazon",
@@ -207,8 +207,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "Brennenstuhl Eco-Line 6-fach",
     "category": "technik",
     "description": "Sechsfach-Steckdosenleiste für geeignete Elektrogeräte.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-technik-uberspannungsschutzleiste.svg",
+    "imageAlt": "KI-Illustration zum Produkttyp Brennenstuhl Eco-Line 6-fach; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "haushalt-bodenwischer": {
     "merchant": "Amazon",
@@ -217,8 +217,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "Leifheit Clean Twist M Ergo",
     "category": "haushalt",
     "description": "Bodenwischsystem für die regelmäßige Haushaltsreinigung.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-haushalt-bodenwischer.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp Leifheit Clean Twist M Ergo; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "haushalt-mikrofaser-tuchset": {
     "merchant": "Amazon",
@@ -227,8 +227,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "Vileda Mikrofaser-Allzwecktuch",
     "category": "haushalt",
     "description": "Mikrofaser-Allzwecktuch zur Reinigung geeigneter Oberflächen.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-haushalt-mikrofaser-tuchset.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp Vileda Mikrofaser-Allzwecktuch; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "homeoffice-funkmaus-m185": {
     "merchant": "Amazon",
@@ -237,8 +237,8 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "Logitech M185 Funkmaus",
     "category": "homeoffice",
     "description": "Kabellose Maus für alltägliche Computerarbeit.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-homeoffice-funkmaus-m185.svg",
+    "imageAlt": "Schematische Produktillustration zum Produkttyp Logitech M185 Funkmaus; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   },
   "haushalt-thermo-hygrometer": {
     "merchant": "Amazon",
@@ -247,7 +247,7 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "title": "TFA Dostmann Thermo-Hygrometer",
     "category": "haushalt",
     "description": "Digitales Messgerät zur Orientierung über Temperatur und Luftfeuchtigkeit im Innenraum.",
-    "image": "",
-    "imageAlt": ""
+    "image": "assets/offer-haushalt-thermo-hygrometer.svg",
+    "imageAlt": "KI-Illustration zum Produkttyp TFA Dostmann Thermo-Hygrometer; kein Originalfoto, Ausführung und Lieferumfang können abweichen. Original beim Händler ansehen."
   }
 };
