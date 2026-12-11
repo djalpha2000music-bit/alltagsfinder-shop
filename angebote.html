@@ -247,7 +247,7 @@
  for(const cat of categories){
    const option=document.createElement("option");option.value=cat;option.textContent=categoryNames[cat]||cat.charAt(0).toLocaleUpperCase("de")+cat.slice(1);categorySelect.appendChild(option);
  }
- const normalize=value=>String(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("de").replace(/ß/g,"ss").replace(/[^a-z0-9]+/g," ").trim();
+ const normalize=value=>String(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("de").replace(/ß/g,"ss").replace(/ø/g,"o").replace(/ł/g,"l").replace(/æ/g,"ae").replace(/œ/g,"oe").replace(/[^a-z0-9]+/g," ").trim();
  const chips=Array.from(document.querySelectorAll("[data-offer-category]"));
  const reset=document.getElementById("offer-reset");
  const empty=document.getElementById("offer-empty");
