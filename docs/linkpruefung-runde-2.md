@@ -11,3 +11,6 @@ Tracking-ID vom Nutzer per PartnerNet-Screenshot bestätigt: alltagsfin03b-21. L
 | Leifheit Clean Twist M Ergo 2.0 52120 | B09GPV8RLF | https://www.preiswecker.com/product/leifheit-set-clean-twist-m-flachwischer-ergo-20-52120-3663 | offen |
 
 Linkmuster: https://www.amazon.de/dp/ASIN/ref=nosim?tag=alltagsfin03b-21. Vor Freigabe Zielprodukt, Variante, Verfügbarkeit, Tracking, Bildrechte und Kennzeichnung prüfen. Keine Preise, keine ungeprüfte Aktivierung. Diese Liste enthält Kandidaten, keine bereits eingepflegten Angebote. Bestehende sechs Angebote unverändert.
+
+## Rückmeldung des Betreibers
+Am 11.12.2026 meldete André nach der Aufforderung, die fünf Links dieser Runde einzeln zu prüfen: „die jetzigen sind fertig“. Die fünf Tracking-Prüfungen werden damit als vom Betreiber erledigt dokumentiert; die einzelnen grünen Ergebnisse wurden nicht unabhängig eingesehen. Produktziel, Variante und Verfügbarkeit weiterhin separat prüfen. Keine automatische Freischaltung.
