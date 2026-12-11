@@ -59,5 +59,195 @@ window.ALLTAGSFINDER_PARTNER_OFFERS = {
     "description": "LED-Partyspot für Lichtakzente bei Veranstaltungen. Exakte LED-Ausstattung, Steuerung, Befestigung und Lieferumfang bitte beim Amazon-Händler prüfen.",
     "image": "assets/eurolite-led-party-tcl-referenz.svg",
     "imageAlt": "Selbst gestaltetes Referenzbild eines LED-PAR-Partyspots – kein Originalfoto des EUROLITE LED PARty TCL Spot"
+  },
+  "mikrofonarm": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B09JBVR5B4/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "RØDE PSA1+ Mikrofonarm",
+    "category": "musik",
+    "description": "Mikrofonarm für ein aufgeräumtes Aufnahme- oder Streaming-Setup.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "powerbank": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B0C9CJKCH3/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "Anker Nano Powerbank 10.000 mAh",
+    "category": "technik",
+    "description": "Mobile Powerbank mit 10.000 mAh als Ergänzung für unterwegs.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "usb-hub": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B0F8MNGVRZ/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "UGREEN Revodok Pro 6-in-1",
+    "category": "technik",
+    "description": "USB-C-Hub Revodok Pro 75775 mit USB-C-Videoausgang statt HDMI. Für geeignete Notebooks und weitere kompatible Geräte.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "streaming-webcam": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B07MM4V7NR/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "Logitech C920s HD Pro Webcam",
+    "category": "gaming",
+    "description": "Webcam für Videogespräche, Streaming und Tutorials. Die C920s besitzt eine Abdeckblende.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "fitnessmatte": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B0GYYZQKT3/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "HyperMotion Fitnessmatte",
+    "category": "freizeit",
+    "description": "Trainingsmatte für geeignete Bodenübungen und Yoga.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "usb-c-ladestation": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B0CZ7BN1MF/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "Anker Prime USB-C-Ladestation 200 W",
+    "category": "technik",
+    "description": "Anker Prime Ladestation mit bis zu 200 W Gesamtleistung für kompatible Geräte.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "kabel-organizer": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B0G3VKJ3X7/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "MiuCo Kabelmanagement-Set",
+    "category": "technik",
+    "description": "Set zur Ordnung von Kabeln am Schreibtisch und Arbeitsplatz.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "schubladeneinsatz": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B07JGWT8WB/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "Amazon Basics Schubladen-Organizer",
+    "category": "haushalt",
+    "description": "Organizer zur übersichtlichen Unterteilung von Schubladen.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "vorratsbehaelter": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B00N3ONWIW/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "EMSA Clip & Close 3er-Set",
+    "category": "haushalt",
+    "description": "Dreiteiliges Vorratsbehälter-Set für die Küchenorganisation.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "reise-organizer": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B0B4JR35QR/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "OSDUE Koffer-Organizer 8-teilig",
+    "category": "unterwegs",
+    "description": "Koffer-Organizer-Set zur Sortierung von Kleidung und Reiseutensilien.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "trinkflasche": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B0F8BX2RCL/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "KIVY Trinkflasche 650 ml",
+    "category": "unterwegs",
+    "description": "Wiederverwendbare Trinkflasche mit 650 ml Fassungsvermögen für unterwegs.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "laptopstaender": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B0B713Q7ZG/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "DURABLE FOLD Laptopständer",
+    "category": "homeoffice",
+    "description": "Laptopständer für einen individuell eingerichteten Arbeitsplatz.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "technik-usb-stick": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B015CH1NAQ/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "SanDisk Ultra Flair 64 GB",
+    "category": "technik",
+    "description": "Kompakter USB-Speicher mit 64 GB für den Transport von Dateien.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "technik-wlan-repeater": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B09N4SJLWM/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "FRITZ!Repeater 1200 AX",
+    "category": "technik",
+    "description": "WLAN-Repeater zur Erweiterung eines bestehenden Funknetzes, mit Wi-Fi 6.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "technik-uberspannungsschutzleiste": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B00EPR5EDW/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "Brennenstuhl Eco-Line 6-fach",
+    "category": "technik",
+    "description": "Sechsfach-Steckdosenleiste für geeignete Elektrogeräte.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "haushalt-bodenwischer": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B09GPV8RLF/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "Leifheit Clean Twist M Ergo",
+    "category": "haushalt",
+    "description": "Bodenwischsystem für die regelmäßige Haushaltsreinigung.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "haushalt-mikrofaser-tuchset": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B002IJK0P6/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "Vileda Mikrofaser-Allzwecktuch",
+    "category": "haushalt",
+    "description": "Mikrofaser-Allzwecktuch zur Reinigung geeigneter Oberflächen.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "homeoffice-funkmaus-m185": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B00552K0GM/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "Logitech M185 Funkmaus",
+    "category": "homeoffice",
+    "description": "Kabellose Maus für alltägliche Computerarbeit.",
+    "image": "",
+    "imageAlt": ""
+  },
+  "haushalt-thermo-hygrometer": {
+    "merchant": "Amazon",
+    "affiliateUrl": "https://www.amazon.de/dp/B000K2DBLS/ref=nosim?tag=alltagsfin03b-21",
+    "published": true,
+    "title": "TFA Dostmann Thermo-Hygrometer",
+    "category": "haushalt",
+    "description": "Digitales Messgerät zur Orientierung über Temperatur und Luftfeuchtigkeit im Innenraum.",
+    "image": "",
+    "imageAlt": ""
   }
 };
