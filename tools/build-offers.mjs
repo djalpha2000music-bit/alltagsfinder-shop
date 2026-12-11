@@ -2,7 +2,7 @@
 /* Generates the public affiliate link map from the reviewed bulk table.
    Never commit passwords, API credentials, personal tokens, or unverified links.
    No network requests, no scraping, no copied Amazon product data. */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 function parseCsv(src) {
@@ -27,6 +27,9 @@ function parseCsv(src) {
   return rows.filter(r => r.some(v => v.trim()));
 }
 
+const args = process.argv.slice(2);
+if (args.some(arg => arg !== '--check')) throw new Error('Unknown option: '+args.join(' '));
+const checkOnly = args.includes('--check');
 const root = process.cwd();
 const index = readFileSync(resolve(root, 'index.html'), 'utf8');
 const intro = 'window.ALLTAGSFINDER_PRODUCTS = ';
@@ -35,6 +38,7 @@ const end = index.indexOf(';\n</script>', start);
 if (start < 0 || end < 0) throw new Error('The embedded catalog could not be read');
 const catalog = JSON.parse(index.slice(start + intro.length, end));
 const catalogIds = new Set(catalog.map(p => p.id));
+if (catalogIds.size !== catalog.length) throw new Error('Duplicate catalog IDs');
 const rows = parseCsv(readFileSync(resolve(root, 'data/affiliate-offers.csv'), 'utf8'));
 const wanted = ['id','produktidee','kategorie','haendler','partnerlink','geprueft','freigeben'];
 const head = rows.shift() || [];
@@ -66,6 +70,12 @@ for (const [i,fields] of rows.entries()) {
     if (!['link.amazon','amzn.to','amazon.de','www.amazon.de','amazon.com','www.amazon.com'].includes(host))
       throw new Error('Amazon offer is not hosted by an allowed Amazon domain: '+id);
   }
+  // Published illustrations must be present in the repository and have descriptive alt text.
+  if (typeof original.image !== 'string' || !/^assets\/[a-zA-Z0-9._/-]+$/.test(original.image) || original.image.split('/').includes('..'))
+    throw new Error('Missing or invalid local illustration path for '+id);
+  const imagePath = resolve(root, original.image);
+  if (!existsSync(imagePath) || !statSync(imagePath).isFile()) throw new Error('Missing illustration file for '+id);
+  if (typeof original.imageAlt !== 'string' || !original.imageAlt.trim()) throw new Error('Missing image alt text for '+id);
   live[id] = {
     merchant, affiliateUrl, published: true,
     title: original.title, category: original.category,
@@ -79,5 +89,10 @@ if (seen.size !== catalogIds.size)
 const generated = '/* Generated from checked affiliate offers. Never add credentials. */\n'
   + 'window.ALLTAGSFINDER_PARTNER_OFFERS = '
   + JSON.stringify(live,null,2).replace(/</g,'\\u003c') + ';\n';
-writeFileSync(resolve(root,'partner-offers.js'), generated, 'utf8');
+const outputPath = resolve(root, 'partner-offers.js');
+if (checkOnly) {
+  if (readFileSync(outputPath, 'utf8') !== generated) throw new Error('Generated offers are out of sync. Review and regenerate before release.');
+} else {
+  writeFileSync(outputPath, generated, 'utf8');
+}
 console.log('Validated '+seen.size+' product ideas; '+Object.keys(live).length+' approved live partner links.');
