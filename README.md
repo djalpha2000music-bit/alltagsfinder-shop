@@ -39,3 +39,6 @@ Für `index.html`, `angebote.html`, `musik-dj.html` und `partner-offers.js` erzw
 
 ## Integrationsschutz – 11.12.2026
 Die ältere Vorbereitung `prep/produktpflege-dezember-2026` enthält nur sechs Freigaben. Nicht ungeprüft übernehmen: 25 aktuelle Freigaben, 670 Katalog-IDs, Referenzbilder und Partnerlink-Zuordnung müssen erhalten bleiben. Diese Dokumentationskorrektur basiert auf dem aktuellen Hauptzweig; keine Änderung an Produktdaten, Partnerlinks oder Live-Deployment.
+
+## Vor jeder Angebotsfreigabe
+Im separaten Arbeitsverzeichnis des aktuellen Zweigs `node tools/build-offers.mjs --check` ausführen. Dieser Modus prüft Katalog-IDs, CSV-Zuordnung, lokale Bilddateien und Alt-Texte sowie die Übereinstimmung mit der generierten Angebotsdatei, ohne sie zu überschreiben. Bei Fehlern zuerst Ursache klären; erst danach gezielt neu generieren. Vor Merge die 25 bestehenden Freigaben mit dem aktuellen main abgleichen und beabsichtigte Änderungen einzeln dokumentieren. Externe Händlerziele, Tracking und Live-Auslieferung werden dadurch nicht geprüft. Die Erweiterung ist gespeichert, der Node-Testlauf steht noch aus.
