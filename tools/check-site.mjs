@@ -18,7 +18,7 @@ try{products=JSON.parse(html.slice(begin+anchor.length,end));}
 catch(e){fail('catalog JSON invalid: '+e.message)}
 if(products.length<670)fail('expected at least 670 product ideas, got '+products.length);
 if(new Set(products.map(p=>p.id)).size!==products.length)fail('duplicate product IDs');
-if(!html.includes('<script src="partner-offers.js"></script>'))fail('active offer registry missing');
+if(!/<script\s+src="partner-offers\.js(?:\?[^"<>]*)?"\s*><\/script>/.test(html))fail('active offer registry missing');
 if(!html.includes('REFERENZ-/SYMBOLBILD'))fail('reference image label missing');
 if(!html.includes('Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.'))fail('required Amazon disclaimer missing');
 const pics=products.filter(p=>p.image);
@@ -58,7 +58,7 @@ if(!text('dj-setup.css').includes('.dj-setup-card'))fail('DJ setup styles missin
 
 if(!text('datenschutz.html').includes('Cloudflare Pages'))fail('hosting missing from privacy page');
 if(!text('transparenz.html').includes('Referenz- und Symbolbilder'))fail('reference-image guidance missing');
-console.log('QA OK: 668 unique ideas; '+pics.length+' reference image assets; '+guides.length+' guide pages; affiliate disclosures and scripts present.');
+console.log('QA OK: '+products.length+' unique ideas; '+pics.length+' reference image assets; '+guides.length+' guide pages; affiliate disclosures and scripts present.');
 
 
 /* Readiness checks for the live offers funnel and actual reference file. */
