@@ -76,7 +76,7 @@ if (picture.length < 2000 || picture.toString('ascii',0,4) !== 'RIFF' || picture
 if (products.find(p=>p.id==='dj-kopfhoerer')?.image !== picturePath)
   fail('Catalog not using actual headphones WebP');
 if (!offersPage.includes('src="'+picturePath+'"')) fail('Offers page missing reference picture');
-if (!offersPage.includes('src="partner-offers.js"') || !offersPage.includes('window.ALLTAGSFINDER_PARTNER_OFFERS'))
+if (!/<script\s+src="partner-offers\.js(?:\?[^"<>]*)?"\s*><\/script>/.test(offersPage) || !offersPage.includes('window.ALLTAGSFINDER_PARTNER_OFFERS'))
   fail('Offers page is not wired to the verified affiliate registry');
 if (!offersPage.includes('Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.'))
   fail('Offers page missing required Amazon associate statement');
