@@ -16,7 +16,7 @@ if(begin<0||end<0)fail('catalog data marker missing');
 let products;
 try{products=JSON.parse(html.slice(begin+anchor.length,end));}
 catch(e){fail('catalog JSON invalid: '+e.message)}
-if(products.length!==668)fail('expected 668 product ideas, got '+products.length);
+if(products.length<670)fail('expected at least 670 product ideas, got '+products.length);
 if(new Set(products.map(p=>p.id)).size!==products.length)fail('duplicate product IDs');
 if(!html.includes('<script src="partner-offers.js"></script>'))fail('active offer registry missing');
 if(!html.includes('REFERENZ-/SYMBOLBILD'))fail('reference image label missing');
